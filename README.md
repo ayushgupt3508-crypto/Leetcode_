@@ -103,6 +103,7 @@
 | ------- |
 | [0344-reverse-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0344-reverse-string) |
 | [0409-longest-palindrome](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0409-longest-palindrome) |
+| [0481-magical-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0481-magical-string) |
 | [0680-valid-palindrome-ii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0680-valid-palindrome-ii) |
 | [0804-unique-morse-code-words](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0819-most-common-word) |
@@ -146,6 +147,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0344-reverse-string) |
+| [0481-magical-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0481-magical-string) |
 | [0680-valid-palindrome-ii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0680-valid-palindrome-ii) |
 | [0821-shortest-distance-to-a-character](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0832-flipping-an-image) |
