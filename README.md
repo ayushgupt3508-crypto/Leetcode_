@@ -8,6 +8,7 @@
 | [1185-day-of-the-week](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1185-day-of-the-week) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1352-product-of-the-last-k-numbers) |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1925-count-square-sum-triples](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1925-count-square-sum-triples) |
