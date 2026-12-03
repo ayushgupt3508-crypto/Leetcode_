@@ -215,6 +215,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0419-battleships-in-a-board](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0419-battleships-in-a-board) |
 | [0841-keys-and-rooms](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0841-keys-and-rooms) |
 ## Breadth-First Search
@@ -229,12 +230,15 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 ## Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
