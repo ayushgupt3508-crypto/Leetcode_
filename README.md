@@ -215,6 +215,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0094-binary-tree-inorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0145-binary-tree-postorder-traversal) |
 | [0419-battleships-in-a-board](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0419-battleships-in-a-board) |
@@ -222,6 +223,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0841-keys-and-rooms) |
 ## Graph Theory
 |  |
@@ -237,12 +239,14 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0094-binary-tree-inorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0094-binary-tree-inorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
