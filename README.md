@@ -127,6 +127,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
@@ -165,6 +166,7 @@
 | [1346-check-if-n-and-its-double-exist](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2540-minimum-common-value](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2540-minimum-common-value) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bubble Sort
 |  |
 | ------- |
