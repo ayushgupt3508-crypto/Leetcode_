@@ -127,6 +127,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
@@ -192,6 +193,7 @@
 | [0832-flipping-an-image](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0832-flipping-an-image) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -245,6 +247,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0145-binary-tree-postorder-traversal) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
