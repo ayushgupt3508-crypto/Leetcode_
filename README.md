@@ -24,6 +24,7 @@
 | [0680-valid-palindrome-ii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0680-valid-palindrome-ii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1221-split-a-string-in-balanced-strings) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Array
@@ -124,6 +125,7 @@
 | [1812-determine-color-of-a-chessboard-square](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1844-replace-all-digits-with-characters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -270,4 +272,8 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0226-invert-binary-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
