@@ -55,6 +55,7 @@
 | [1748-sum-of-unique-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1748-sum-of-unique-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2540-minimum-common-value) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -78,6 +79,7 @@
 | [1748-sum-of-unique-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1748-sum-of-unique-elements) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2301-match-substring-after-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2540-minimum-common-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
@@ -128,6 +130,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -278,4 +281,8 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
