@@ -60,6 +60,7 @@
 | [2540-minimum-common-value](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2540-minimum-common-value) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2815-max-pair-sum-in-an-array](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2815-max-pair-sum-in-an-array) |
+| [2869-minimum-operations-to-collect-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3364-minimum-positive-sum-subarray) |
@@ -85,6 +86,7 @@
 | [2301-match-substring-after-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2540-minimum-common-value) |
 | [2815-max-pair-sum-in-an-array](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2815-max-pair-sum-in-an-array) |
+| [2869-minimum-operations-to-collect-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |
@@ -166,6 +168,7 @@
 | [0645-set-mismatch](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0832-flipping-an-image) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2869-minimum-operations-to-collect-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2869-minimum-operations-to-collect-elements) |
 ## Two Pointers
 |  |
 | ------- |
