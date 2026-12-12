@@ -69,6 +69,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3364-minimum-positive-sum-subarray) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
 |  |
 | ------- |
@@ -186,6 +187,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2540-minimum-common-value](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2540-minimum-common-value) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Bubble Sort
 |  |
 | ------- |
