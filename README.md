@@ -69,6 +69,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3364-minimum-positive-sum-subarray) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Hash Table
@@ -300,6 +301,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## String Matching
 |  |
 | ------- |
