@@ -5,6 +5,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0002-add-two-numbers) |
 | [1185-day-of-the-week](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1185-day-of-the-week) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1352-product-of-the-last-k-numbers) |
@@ -311,4 +312,12 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2301-match-substring-after-replacement) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
