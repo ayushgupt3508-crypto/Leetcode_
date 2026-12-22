@@ -29,6 +29,7 @@
 | [1221-split-a-string-in-balanced-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
@@ -98,6 +99,7 @@
 | [2815-max-pair-sum-in-an-array](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2815-max-pair-sum-in-an-array) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Binary Indexed Tree
 |  |
@@ -126,6 +128,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
@@ -152,6 +155,7 @@
 | [2301-match-substring-after-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
@@ -169,6 +173,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1748-sum-of-unique-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Counting Sort
 |  |
