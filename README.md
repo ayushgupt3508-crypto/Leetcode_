@@ -158,6 +158,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Enumeration
 |  |
 | ------- |
