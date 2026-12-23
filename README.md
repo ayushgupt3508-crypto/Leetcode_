@@ -75,6 +75,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Hash Table
 |  |
@@ -233,6 +234,7 @@
 | [2739-total-distance-traveled](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2739-total-distance-traveled) |
 | [3360-stone-removal-game](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
 ## Divide and Conquer
 |  |
 | ------- |
