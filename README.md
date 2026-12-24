@@ -77,6 +77,7 @@
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,6 +103,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -131,6 +133,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## String
 |  |
 | ------- |
@@ -177,6 +180,7 @@
 | [1748-sum-of-unique-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1748-sum-of-unique-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Counting Sort
 |  |
 | ------- |
@@ -235,6 +239,7 @@
 | [3360-stone-removal-game](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -328,4 +333,12 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0002-add-two-numbers) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
+## Ordered Set
+|  |
+| ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 <!---LeetCode Topics End-->
