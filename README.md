@@ -32,6 +32,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Array
 |  |
 | ------- |
@@ -75,6 +76,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 | [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -119,6 +121,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2540-minimum-common-value](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2540-minimum-common-value) |
+| [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Sorting
 |  |
 | ------- |
@@ -230,6 +233,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3364-minimum-positive-sum-subarray) |
+| [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Simulation
 |  |
 | ------- |
