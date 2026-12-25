@@ -161,6 +161,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3813-vowel-consonant-score](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3813-vowel-consonant-score) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Enumeration
@@ -238,6 +239,7 @@
 | [2739-total-distance-traveled](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2739-total-distance-traveled) |
 | [3360-stone-removal-game](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3813-vowel-consonant-score](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3813-vowel-consonant-score) |
 | [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Divide and Conquer
