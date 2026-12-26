@@ -20,6 +20,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Greedy
 |  |
 | ------- |
@@ -169,6 +170,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3813-vowel-consonant-score](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3813-vowel-consonant-score) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
+| [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Enumeration
 |  |
@@ -186,6 +188,7 @@
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1748-sum-of-unique-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Counting Sort
