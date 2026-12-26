@@ -3,10 +3,10 @@ class Solution {
         int netH = 0, netV = 0, underscores = 0;
         for(char ch : moves.toCharArray()){
             switch(ch) {
-                case 'U' -> netV++;
-                case 'D' -> netV--;
-                case 'R' -> netH++;
-                case 'L' -> netH--;
+                case 'U' -> { netV++; break; }
+                case 'D' -> { netV--; break; }
+                case 'R' -> { netH++; break; }
+                case 'L' -> { netH--; break; }
                 default -> underscores++;
             }
         }
