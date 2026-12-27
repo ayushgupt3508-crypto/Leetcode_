@@ -20,6 +20,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3894-traffic-signal-color) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Greedy
 |  |
@@ -170,6 +171,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3813-vowel-consonant-score](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3813-vowel-consonant-score) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3894-traffic-signal-color) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Enumeration
@@ -251,6 +253,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3813-vowel-consonant-score](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3813-vowel-consonant-score) |
 | [3842-toggle-light-bulbs](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Divide and Conquer
