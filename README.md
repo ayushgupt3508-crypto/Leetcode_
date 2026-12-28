@@ -79,6 +79,7 @@
 | [3842-toggle-light-bulbs](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 | [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
@@ -241,6 +242,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Simulation
 |  |
