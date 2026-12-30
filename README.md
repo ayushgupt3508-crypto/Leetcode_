@@ -22,6 +22,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3894-traffic-signal-color) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Greedy
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 | [4020-elevator-requests-i](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4020-elevator-requests-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4038-count-integers-appearing-in-a-single-block) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4061-minimum-queen-moves-to-reach-target) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Hash Table
 |  |
