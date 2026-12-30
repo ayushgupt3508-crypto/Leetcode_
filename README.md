@@ -37,6 +37,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
+| [4026-maximum-gap-between-stations](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4026-maximum-gap-between-stations) |
 ## Array
 |  |
 | ------- |
@@ -178,6 +179,7 @@
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3894-traffic-signal-color) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [4026-maximum-gap-between-stations](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4026-maximum-gap-between-stations) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Enumeration
 |  |
@@ -226,6 +228,7 @@
 | [2540-minimum-common-value](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/2540-minimum-common-value) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [4026-maximum-gap-between-stations](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4026-maximum-gap-between-stations) |
 ## Bubble Sort
 |  |
 | ------- |
