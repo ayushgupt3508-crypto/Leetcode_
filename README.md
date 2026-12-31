@@ -136,6 +136,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0169-majority-element) |
+| [0295-find-median-from-data-stream](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0295-find-median-from-data-stream) |
 | [0645-set-mismatch](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0645-set-mismatch) |
 | [1051-height-checker](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1200-minimum-absolute-difference) |
@@ -217,6 +218,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0344-reverse-string) |
 | [0481-magical-string](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0481-magical-string) |
 | [0680-valid-palindrome-ii](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0680-valid-palindrome-ii) |
@@ -276,10 +278,12 @@
 ## Design
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0295-find-median-from-data-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0295-find-median-from-data-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/1352-product-of-the-last-k-numbers) |
 ## Matrix
 |  |
@@ -361,6 +365,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/0295-find-median-from-data-stream) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/ayushgupt3508-crypto/Leetcode_/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Ordered Set
 |  |
